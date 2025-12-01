@@ -1,0 +1,53 @@
+/* Gaya untuk butang */
+button {
+    font-family: Elephant;
+    font-size: 36px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: #f8f8f8;
+    color: #CBAE9B;  /* Menukar warna teks dalam butang */
+    border: 2px solid #AC8A76;  /* Menukar warna border */
+    margin: 10px;
+}
+
+/* Gaya untuk pusatkan gambar dan heading */
+.centered {
+    text-align: center;
+    margin-top: 50px;
+    position: relative;
+}
+
+/* Gaya untuk gambar bergerak */
+.marquee-image {
+    width: 20%;  /* Saiz gambar lebih kecil */
+    height: auto;
+    animation: scroll-left 10s linear infinite;
+}
+
+/* Animasi pergerakan gambar */
+@keyframes scroll-left {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* Gaya untuk heading (untuk index.html dan pers.html) */
+h1 {
+    font-family: Broadway;
+    font-size: 36px;
+    color: #BED9F4;  /* Menukar warna teks */
+    margin-top: 20px;
+    letter-spacing: 5px;  /* Menambah jarak antara huruf */
+}
+
+/* Gaya untuk heading Personal Details pada pers.html */
+.personal-heading {
+    font-family: Elephant;  /* Font Elephant */
+    font-size: 36px;        /* Saiz 36px */
+    color: #8B9D88;         /* Warna hijau kelabu */
+    margin-top: 20px;
+    letter-spacing: 5px;    /* Menambah jarak antara huruf */
+}

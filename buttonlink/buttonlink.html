@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Index</title>
+    <style>
+        /* Gaya untuk butang */
+        button {
+            font-family: Elephant;
+            font-size: 36px;
+            padding: 10px 20px;
+            border-radius: 5px;
+            background-color: #f8f8f8;
+            border: 2px solid #007bff;
+            margin: 10px;
+        }
+
+        /* Gaya untuk pusatkan gambar */
+        .centered {
+            text-align: center;
+            margin-top: 50px;
+            position: relative;
+        }
+
+        /* Gaya untuk gambar bergerak */
+        .marquee-image {
+            width: 100%;
+            height: auto;
+            animation: scroll-left 10s linear infinite;
+        }
+
+        /* Animasi pergerakan gambar */
+        @keyframes scroll-left {
+            0% {
+                transform: translateX(100%);
+            }
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+    </style>
+</head>
+<body style="background-color: lightgreen;">
+
+    <!-- Menampilkan gambar bergerak di tengah-tengah -->
+    <div class="centered">
+        <img src="image.jpg" alt="Image" class="marquee-image">
+    </div>
+
+    <!-- Butang untuk navigasi ke halaman lain -->
+    <div style="text-align: center;">
+        <!-- Butang HOME -->
+        <a href="index.html">
+            <button>HOME</button>
+        </a>
+        <!-- Butang Personal Details -->
+        <a href="pers.html">
+            <button>Personal Details</button>
+        </a>
+        <!-- Butang Education -->
+        <a href="edu.html">
+            <button>Education</button>
+        </a>
+    </div>
+
+</body>
+</html>
